@@ -8,7 +8,6 @@ import { parseZodErrors } from './utils/zod';
  */
 const rootDir: string = path.resolve('src');
 
-// eslint-disable-next-line @typescript-eslint/typedef
 const configSchema = z.object({
   /**
    * Top-level domain.
@@ -63,7 +62,6 @@ const enum NodeEnv {
 
 const DEFAULT_PORT: number = 2000;
 
-// eslint-disable-next-line @typescript-eslint/typedef
 const envSchema = z.object({
   LOG_LEVEL: z
     .enum([LogLevel.Debug, LogLevel.Info, LogLevel.Warn, LogLevel.Error])
