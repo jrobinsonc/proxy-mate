@@ -11,4 +11,3 @@ updates:
       interval: 'weekly'
     commit-message:
       prefix: 'chore'
-    target-branch: 'develop'
