@@ -34,7 +34,6 @@ describe('Reverse Proxy Plugin', () => {
   });
 
   it('should proxy requests when host matches', async () => {
-    // eslint-disable-next-line @typescript-eslint/typedef
     const response = await fastify.inject({
       method: 'GET',
       url: '/',
@@ -48,7 +47,6 @@ describe('Reverse Proxy Plugin', () => {
   });
 
   it('should return 404 when host does not match any route', async () => {
-    // eslint-disable-next-line @typescript-eslint/typedef
     const response = await fastify.inject({
       method: 'GET',
       url: '/',
